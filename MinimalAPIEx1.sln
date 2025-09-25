@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimalAPIEx1", "MinimalAPIEx1\MinimalAPIEx1.csproj", "{6A89F2DF-10C5-49E1-BBF8-8055F45A26BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A89F2DF-10C5-49E1-BBF8-8055F45A26BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A89F2DF-10C5-49E1-BBF8-8055F45A26BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A89F2DF-10C5-49E1-BBF8-8055F45A26BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A89F2DF-10C5-49E1-BBF8-8055F45A26BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E6817B5-E1BA-47A5-BAD0-9B7E31E02E4A}
+	EndGlobalSection
+EndGlobal
